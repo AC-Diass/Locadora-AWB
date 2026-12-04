@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Quiz de Filmes - Locadora{% endblock %}
+{% block content %}
+<div class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+    <h1 class="display-6 fw-bold">🎞️ Quiz de Filmes</h1>
+    <p class="text-muted">São 10 perguntas sobre cinema. Cada resposta certa vale 10 pontos no ranking!</p>
+    <p class="small">Seus pontos no quiz: <strong>{{ usuario.get('quiz_pontos', 0) }}</strong></p>
+    <form action="{{ url_for('quiz_iniciar') }}" method="POST">
+        <button type="submit" class="btn btn-primary">Começar o quiz</button>
+    </form>
+</div>
+{% endblock %}

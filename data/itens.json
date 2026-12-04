@@ -1,0 +1,90 @@
+[
+    {
+        "id": "e7ec8cee-8196-40cd-a6ed-f3d2d97f92e0",
+        "titulo": "Avengers: Endgame (2019)",
+        "categoria": "Aventura",
+        "descricao": "Filme importado automaticamente do catálogo global da OMDb.",
+        "preco": 7.5,
+        "copias": 1,
+        "imagem": "",
+        "poster_api": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "user_id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+        "autor_nome": "Júnior Bastos",
+        "locatarios": [
+            {
+                "id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+                "nome": "Júnior Bastos",
+                "foto": "b9a57196-5db7-409b-a473-2d722ba866e1_user-33638_1280.png"
+            },
+            {
+                "id": "12c2c865-58f5-4af4-9d64-a49e3affa249",
+                "nome": "Kesya Marques",
+                "foto": "f3149bdf-57b6-4174-8d72-6b5409824744_OIP.webp"
+            }
+        ]
+    },
+    {
+        "id": "056665a7-f76d-4753-b278-44d9db6492e9",
+        "titulo": "Harry Potter and the Half-Blood Prince (2009)",
+        "categoria": "Aventura",
+        "descricao": "Filme importado automaticamente do catálogo global da OMDb.",
+        "preco": 7.5,
+        "copias": 2,
+        "imagem": "",
+        "poster_api": "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+        "user_id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+        "autor_nome": "Júnior Bastos",
+        "locatarios": [
+            {
+                "id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+                "nome": "Júnior Bastos",
+                "foto": "b9a57196-5db7-409b-a473-2d722ba866e1_user-33638_1280.png"
+            }
+        ]
+    },
+    {
+        "id": "688c2099-366d-4654-94da-906c2e6682f6",
+        "titulo": "Titanic (1997)",
+        "categoria": "Aventura",
+        "descricao": "Filme importado automaticamente do catálogo global da OMDb.",
+        "preco": 7.5,
+        "copias": 3,
+        "imagem": "",
+        "poster_api": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+        "user_id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+        "autor_nome": "Júnior Bastos",
+        "locatarios": []
+    },
+    {
+        "id": "5f6484cb-215c-48bd-8669-54871915987b",
+        "titulo": "The Matrix (1999)",
+        "categoria": "Aventura",
+        "descricao": "Filme importado automaticamente do catálogo global da OMDb.",
+        "preco": 7.5,
+        "copias": 3,
+        "imagem": "",
+        "poster_api": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+        "user_id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+        "autor_nome": "Júnior Bastos",
+        "locatarios": []
+    },
+    {
+        "id": "fc16d7f5-9bef-449c-b269-188c2b36ed63",
+        "titulo": "The Truman Show (1998)",
+        "categoria": "Aventura",
+        "descricao": "Filme importado automaticamente do catálogo global da OMDb.",
+        "preco": 7.5,
+        "copias": 2,
+        "imagem": "",
+        "poster_api": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+        "user_id": "12c2c865-58f5-4af4-9d64-a49e3affa249",
+        "autor_nome": "Kesya Marques",
+        "locatarios": [
+            {
+                "id": "12c2c865-58f5-4af4-9d64-a49e3affa249",
+                "nome": "Kesya Marques",
+                "foto": "f3149bdf-57b6-4174-8d72-6b5409824744_OIP.webp"
+            }
+        ]
+    }
+]

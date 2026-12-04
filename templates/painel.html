@@ -1,0 +1,108 @@
+
+{% extends "base.html" %}
+{% block title %}Painel - Locadora{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Catálogo e Gestão da Locadora</h2>
+    <a href="{{ url_for('criar_item') }}" class="btn btn-success">+ Cadastrar Novo Filme</a>
+</div>
+
+<form method="GET" action="{{ url_for('painel') }}" class="row g-2 mb-4">
+    <div class="col-md-5">
+        <input
+            type="text"
+            name="q"
+            class="form-control"
+            placeholder="Pesquisar por título do filme"
+            value="{{ request.args.get('q', '') }}"
+        >
+    </div>
+    <div class="col-md-5">
+        <input
+            type="text"
+            name="categoria"
+            class="form-control"
+            placeholder="Pesquisar por gênero (ex.: Ação, Comédia, Drama)"
+            value="{{ request.args.get('categoria', '') }}"
+        >
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-primary">Pesquisar</button>
+        <a href="{{ url_for('painel') }}" class="btn btn-outline-secondary">Limpar</a>
+    </div>
+</form>
+
+<div class="row">
+    {% for item in itens %}
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                {% if item.poster_api %}
+                    <img src="{{ item.poster_api }}" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Poster API">
+                {% elif item.imagem %}
+                    <img src="{{ url_for('static', filename='uploads/' + item.imagem) }}" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Capa">
+                {% else %}
+                    <div class="card-img-top bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 250px;">Sem Imagem</div>
+                {% endif %}
+                
+                <div class="card-body">
+                    <h5 class="card-title">{{ item.titulo }}</h5>
+                    <p class="text-muted small">Gênero: {{ item.categoria }} | Preço: R$ {{ item.preco }}</p>
+                    <p class="card-text">{{ item.descricao }}</p>
+                    <p class="small"><strong>Cópias Disponíveis:</strong> {{ item.copias }}</p>
+
+                    {% if item.locatarios and item.locatarios|length > 0 %}
+                        <div class="mt-2">
+                            <p class="small text-muted mb-1"><strong>Alugado por:</strong></p>
+                            {% for loc in item.locatarios %}
+                                <div class="alert alert-warning py-1 px-2 small d-flex align-items-center mb-1">
+                                    <img src="{{ url_for('static', filename='uploads/' + loc.foto) }}" class="rounded-circle me-2" width="22" height="22" style="object-fit: cover;">
+                                    <span><strong>{{ loc.nome }}</strong></span>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+                
+                <div class="card-footer bg-white border-top-0 d-flex justify-content-between align-items-center">
+                    <div>
+                        {# Variável para verificar se o utilizador atual já alugou este item #}
+                        {% set ja_alugou = namespace(valor=false) %}
+                        {% if item.locatarios %}
+                            {% for loc in item.locatarios %}
+                                {% if loc.id == session.get('user_id') %}
+                                    {% set ja_alugou.valor = true %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+
+                        {% if ja_alugou.valor %}
+                            <form action="{{ url_for('devolver_item', id_item=item.id) }}" method="POST" class="d-inline">
+                                <button type="submit" class="btn btn-sm btn-secondary">Devolver</button>
+                            </form>
+                        {% else %}
+                            {% if item.copias > 0 %}
+                                <form action="{{ url_for('alugar_item', id_item=item.id) }}" method="POST" class="d-inline">
+                                    <button type="submit" class="btn btn-sm btn-primary">Alugar</button>
+                                </form>
+                            {% else %}
+                                <span class="badge bg-secondary">Esgotado</span>
+                            {% endif %}
+                        {% endif %}
+                    </div>
+                    
+                    {% if item.user_id == session.get('user_id') %}
+                        <div>
+                            <a href="{{ url_for('editar_item', id_item=item.id) }}" class="btn btn-sm btn-outline-warning">Editar</a>
+                            <form action="{{ url_for('excluir_item', id_item=item.id) }}" method="POST" class="d-inline" onsubmit="return confirm('Deseja excluir?')">
+                                <button type="submit" class="btn btn-sm btn-outline-danger">Excluir</button>
+                            </form>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    {% else %}
+        <p class="text-muted">Nenhum filme cadastrado na locadora ainda.</p>
+    {% endfor %}
+</div>
+{% endblock %}

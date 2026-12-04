@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Resultado do Quiz - Locadora{% endblock %}
+{% block content %}
+<div class="p-4 mb-4 bg-white rounded-3 shadow-sm text-center">
+    <h1 class="display-6 fw-bold">Fim do quiz!</h1>
+    <p class="fs-5">Você acertou {{ acertos }} de {{ total }} perguntas e ganhou <strong>{{ pontos }}</strong> pontos.</p>
+    <form action="{{ url_for('quiz_iniciar') }}" method="POST" class="d-inline">
+        <button type="submit" class="btn btn-primary">Jogar de novo</button>
+    </form>
+    <a href="{{ url_for('ranking') }}" class="btn btn-outline-secondary">Ver ranking</a>
+</div>
+{% endblock %}

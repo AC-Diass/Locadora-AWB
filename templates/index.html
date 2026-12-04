@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Catálogo Global - Locadora{% endblock %}
+{% block content %}
+<div class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+    <h1 class="display-6 fw-bold">🎬 Catálogo de Filmes</h1>
+    <p class="text-muted">Explore os sucessos do cinema mundial e adicione-os diretamente à nossa locadora com um clique!</p>
+    
+    <form method="GET" action="{{ url_for('index') }}" class="input-group mb-4">
+        <input type="text" class="form-control" name="busca" placeholder="Pesquisar por título (ex: Batman, Matrix, Star Wars)..." value="{{ termo_busca }}">
+        <button class="btn btn-primary" type="submit">Pesquisar</button>
+    </form>
+
+    {% if catalogo_filmes %}
+        <div class="row">
+            {% for filme in catalogo_filmes %}
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        {% if filme.Poster != "N/A" %}
+                            <img src="{{ filme.Poster }}" class="card-img-top" style="height: 320px; object-fit: cover;" alt="Poster">
+                        {% else %}
+                            <div class="card-img-top bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 320px;">Sem Imagem</div>
+                        {% endif %}
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title fs-6">{{ filme.Title }}</h5>
+                                <p class="card-text text-muted small">Ano: {{ filme.Year }}</p>
+                            </div>
+                            
+                            {% if session.get('user_id') %}
+                                <form action="{{ url_for('importar_api') }}" method="POST" class="mt-2">
+                                    <input type="hidden" name="titulo" value="{{ filme.Title }}">
+                                    <input type="hidden" name="ano" value="{{ filme.Year }}">
+                                    <input type="hidden" name="poster" value="{{ filme.Poster }}">
+                                    <button type="submit" class="btn btn-outline-success btn-sm w-100">+ Adicionar à Locadora</button>
+                                </form>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="text-muted">Nenhum filme encontrado para esta pesquisa.</p>
+    {% endif %}
+</div>
+{% endblock %}

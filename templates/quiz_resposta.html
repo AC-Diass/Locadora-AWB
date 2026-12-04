@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Quiz de Filmes - Locadora{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-body">
+                <h5 class="card-title mb-3">{{ pergunta.pergunta }}</h5>
+                {% if acertou %}
+                    <div class="alert alert-success">Você acertou!</div>
+                {% else %}
+                    <div class="alert alert-danger">Você errou. Sua resposta: {{ pergunta.opcoes[escolha] }}</div>
+                {% endif %}
+                <p>Resposta certa: <strong>{{ pergunta.opcoes[pergunta.resposta] }}</strong></p>
+                <p class="text-muted">{{ pergunta.explicacao }}</p>
+                <a href="{{ url_for('quiz_pergunta') }}" class="btn btn-primary">Próxima</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

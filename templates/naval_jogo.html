@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Batalha Naval - Locadora{% endblock %}
+{% block content %}
+<h2 class="mb-3">⚓ Batalha Naval</h2>
+
+{% if partida.status == 'vitoria' %}
+    <div class="alert alert-success">Você venceu esta partida!</div>
+{% elif partida.status == 'derrota' %}
+    <div class="alert alert-danger">Você perdeu esta partida.</div>
+{% else %}
+    <p class="text-muted">Clique numa posição do radar para atirar. Navios inimigos restantes: <strong>{{ restantes }}</strong></p>
+{% endif %}
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Radar (inimigo)</h5>
+                <table class="table table-bordered text-center w-auto mb-0">
+                    <tr>
+                        <th></th>
+                        {% for letra in letras %}<th>{{ letra }}</th>{% endfor %}
+                    </tr>
+                    {% for linha in radar %}
+                        {% set l = loop.index0 %}
+                        <tr>
+                            <th>{{ loop.index }}</th>
+                            {% for celula in linha %}
+                                <td>
+                                    {% if celula == 'acerto' %}
+                                        <span class="text-danger fw-bold">X</span>
+                                    {% elif celula == 'erro' %}
+                                        <span class="text-primary">o</span>
+                                    {% elif partida.status == 'jogando' %}
+                                        <form action="{{ url_for('naval_atirar', id_partida=partida.id) }}" method="POST">
+                                            <input type="hidden" name="l" value="{{ l }}">
+                                            <input type="hidden" name="c" value="{{ loop.index0 }}">
+                                            <button type="submit" class="btn btn-sm btn-outline-secondary">&nbsp;&nbsp;</button>
+                                        </form>
+                                    {% endif %}
+                                </td>
+                            {% endfor %}
+                        </tr>
+                    {% endfor %}
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Minha frota</h5>
+                <table class="table table-bordered text-center w-auto mb-2">
+                    <tr>
+                        <th></th>
+                        {% for letra in letras %}<th>{{ letra }}</th>{% endfor %}
+                    </tr>
+                    {% for linha in frota %}
+                        <tr>
+                            <th>{{ loop.index }}</th>
+                            {% for celula in linha %}
+                                <td>
+                                    {% if celula == 'acerto' %}
+                                        <span class="text-danger fw-bold">X</span>
+                                    {% elif celula == 'erro' %}
+                                        <span class="text-primary">o</span>
+                                    {% elif celula == 'navio' %}
+                                        <span class="badge bg-secondary">N</span>
+                                    {% endif %}
+                                </td>
+                            {% endfor %}
+                        </tr>
+                    {% endfor %}
+                </table>
+                <p class="small text-muted mb-0">X = acertou, o = água, N = meu navio</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a href="{{ url_for('naval_lista') }}" class="btn btn-outline-secondary">Voltar às partidas</a>
+{% endblock %}

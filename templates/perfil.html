@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <h2 class="mb-4">Meu Perfil</h2>
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="text-center mb-4">
+                    {% set foto_atual = usuario.get('foto') or 'default.png' %}
+                    <img src="{{ url_for('static', filename='uploads/' + foto_atual) }}"
+                         alt="Foto de perfil"
+                         class="rounded-circle"
+                         width="110"
+                         height="110"
+                         style="object-fit: cover;">
+                </div>
+
+                <p class="text-center small text-muted">
+                    Quiz: {{ usuario.get('quiz_pontos', 0) }} pontos em {{ usuario.get('quiz_partidas', 0) }} partidas<br>
+                    Batalha Naval: {{ usuario.get('naval_vitorias', 0) }} vitórias e {{ usuario.get('naval_derrotas', 0) }} derrotas
+                </p>
+
+                <form method="POST" action="{{ url_for('perfil') }}" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text"
+                               class="form-control"
+                               id="nome"
+                               name="nome"
+                               value="{{ usuario.get('nome', '') }}"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" style="pointer-events: none; user-select: none;">E-mail</label>
+                        <p class="form-control border bg-light mb-0" style="pointer-events: none; user-select: none;">
+                            {{ usuario.get('email', '') }}
+                        </p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="senha" class="form-label">Nova senha (deixe em branco para manter a atual)</label>
+                        <input type="password"
+                               class="form-control"
+                               id="senha"
+                               name="senha">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="foto" class="form-label">Foto de perfil</label>
+                        <input type="file"
+                               class="form-control"
+                               id="foto"
+                               name="foto"
+                               accept="image/*">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Salvar alterações</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card border-danger shadow-sm mt-4" id="excluir-conta">
+            <div class="card-body">
+                <h5 class="card-title text-danger">Excluir conta</h5>
+                <p class="card-text small text-muted">Esta ação remove o seu usuário permanentemente.</p>
+                <form method="POST" action="{{ url_for('excluir_perfil') }}">
+                    <button type="submit" class="btn btn-outline-danger w-100" onclick="return confirm('Tem certeza de que deseja excluir a sua conta permanentemente?')">Excluir conta</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

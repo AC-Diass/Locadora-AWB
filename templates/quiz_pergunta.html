@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Quiz de Filmes - Locadora{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-body">
+                <p class="text-muted small mb-1">Pergunta {{ numero }} de {{ total }}</p>
+                <h4 class="card-title mb-4">{{ pergunta.pergunta }}</h4>
+                <form method="POST" action="{{ url_for('quiz_responder') }}">
+                    <input type="hidden" name="numero" value="{{ numero }}">
+                    {% for opcao in pergunta.opcoes %}
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="opcao" id="opcao{{ loop.index0 }}" value="{{ loop.index0 }}" required>
+                            <label class="form-check-label" for="opcao{{ loop.index0 }}">{{ opcao }}</label>
+                        </div>
+                    {% endfor %}
+                    <button type="submit" class="btn btn-primary mt-3">Responder</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

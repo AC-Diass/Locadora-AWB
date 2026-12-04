@@ -1,0 +1,1886 @@
+[
+ {
+  "id": 1,
+  "pergunta": "Qual destes personagens é o vilão da franquia 'A Hora do Pesadelo'?",
+  "opcoes": [
+   "Freddy Krueger",
+   "Leatherface",
+   "Jason Voorhees",
+   "Michael Myers"
+  ],
+  "resposta": 0,
+  "explicacao": "Freddy ataca os jovens dentro dos sonhos, com sua luva de lâminas e suéter listrado."
+ },
+ {
+  "id": 2,
+  "pergunta": "Qual ator interpreta Jack Torrance em 'O Iluminado' (1980)?",
+  "opcoes": [
+   "Al Pacino",
+   "Anthony Hopkins",
+   "Jack Nicholson",
+   "Robert De Niro"
+  ],
+  "resposta": 2,
+  "explicacao": "Nicholson protagonizou o clássico de Stanley Kubrick, baseado no romance de Stephen King."
+ },
+ {
+  "id": 3,
+  "pergunta": "Quem dirigiu 'Tubarão' (1975)?",
+  "opcoes": [
+   "Ridley Scott",
+   "George Lucas",
+   "John Carpenter",
+   "Steven Spielberg"
+  ],
+  "resposta": 3,
+  "explicacao": "Tubarão inaugurou a era dos blockbusters de verão."
+ },
+ {
+  "id": 4,
+  "pergunta": "Na franquia 'Sexta-Feira 13', qual assassino usa uma máscara de hóquei?",
+  "opcoes": [
+   "Michael Myers",
+   "Ghostface",
+   "Pinhead",
+   "Jason Voorhees"
+  ],
+  "resposta": 3,
+  "explicacao": "Jason só passou a usar a máscara de hóquei a partir do terceiro filme da série."
+ },
+ {
+  "id": 5,
+  "pergunta": "Em que ano foi lançado 'Psicose', de Alfred Hitchcock?",
+  "opcoes": [
+   "1963",
+   "1960",
+   "1968",
+   "1956"
+  ],
+  "resposta": 1,
+  "explicacao": "Hitchcock filmou em preto e branco e com equipe de TV para manter o orçamento baixo."
+ },
+ {
+  "id": 6,
+  "pergunta": "Quem dirigiu 'Halloween – A Noite do Terror' (1978)?",
+  "opcoes": [
+   "John Carpenter",
+   "Sam Raimi",
+   "Wes Craven",
+   "Tobe Hooper"
+  ],
+  "resposta": 0,
+  "explicacao": "Carpenter também compôs a trilha minimalista que virou marca do filme."
+ },
+ {
+  "id": 7,
+  "pergunta": "Em 'O Iluminado', como se chama o hotel isolado onde a família passa o inverno?",
+  "opcoes": [
+   "Hotel Overlook",
+   "Hotel Bates",
+   "Hotel Transilvânia",
+   "Hotel Cecil"
+  ],
+  "resposta": 0,
+  "explicacao": "O Overlook é inspirado no Stanley Hotel, no Colorado, que hospedou Stephen King."
+ },
+ {
+  "id": 8,
+  "pergunta": "Quem interpreta Norman Bates em 'Psicose' (1960)?",
+  "opcoes": [
+   "Anthony Perkins",
+   "Boris Karloff",
+   "Vincent Price",
+   "Christopher Lee"
+  ],
+  "resposta": 0,
+  "explicacao": "Perkins ficou tão associado ao papel que reviveu Norman em várias continuações."
+ },
+ {
+  "id": 9,
+  "pergunta": "Qual pergunta o assassino faz ao telefone na cena de abertura de 'Pânico' (1996)?",
+  "opcoes": [
+   "Qual é o seu filme de terror favorito?",
+   "Qual é o seu maior medo?",
+   "Quem está aí?",
+   "Você gosta de filmes de suspense?"
+  ],
+  "resposta": 0,
+  "explicacao": "Wes Craven abriu o filme com Drew Barrymore ao telefone, quebrando a expectativa do público."
+ },
+ {
+  "id": 10,
+  "pergunta": "Quem dirigiu o original 'A Hora do Pesadelo' (1984)?",
+  "opcoes": [
+   "Wes Craven",
+   "George A. Romero",
+   "Sam Raimi",
+   "John Carpenter"
+  ],
+  "resposta": 0,
+  "explicacao": "Craven também criou a franquia 'Pânico'."
+ },
+ {
+  "id": 11,
+  "pergunta": "Quem interpreta o palhaço Pennywise em 'It: A Coisa' (2017)?",
+  "opcoes": [
+   "Javier Bardem",
+   "Tim Curry",
+   "Bill Skarsgård",
+   "Jared Leto"
+  ],
+  "resposta": 2,
+  "explicacao": "Tim Curry viveu o palhaço na minissérie de 1990."
+ },
+ {
+  "id": 12,
+  "pergunta": "Qual filme de 1999, feito com câmeras de mão e baixíssimo orçamento, popularizou o estilo 'found footage'?",
+  "opcoes": [
+   "REC",
+   "Atividade Paranormal",
+   "Cloverfield",
+   "A Bruxa de Blair"
+  ],
+  "resposta": 3,
+  "explicacao": "Produzido com pouquíssimo dinheiro, arrecadou centenas de milhões de dólares no mundo."
+ },
+ {
+  "id": 13,
+  "pergunta": "Quem dirigiu 'O Bebê de Rosemary' (1968)?",
+  "opcoes": [
+   "Brian De Palma",
+   "Dario Argento",
+   "Roman Polanski",
+   "Stanley Kubrick"
+  ],
+  "resposta": 2,
+  "explicacao": "Baseado no romance de Ira Levin, é um dos pilares do terror psicológico."
+ },
+ {
+  "id": 14,
+  "pergunta": "Em que ano foi lançado 'Nosferatu', de F. W. Murnau?",
+  "opcoes": [
+   "1910",
+   "1922",
+   "1931",
+   "1927"
+  ],
+  "resposta": 1,
+  "explicacao": "Versão não autorizada de 'Drácula', o filme quase foi destruído por processos judiciais."
+ },
+ {
+  "id": 15,
+  "pergunta": "Quem dirigiu 'A Noite dos Mortos-Vivos' (1968), marco dos filmes de zumbi?",
+  "opcoes": [
+   "Sam Raimi",
+   "George A. Romero",
+   "Tobe Hooper",
+   "Lucio Fulci"
+  ],
+  "resposta": 1,
+  "explicacao": "Romero filmou em preto e branco com orçamento minúsculo e criou o zumbi moderno do cinema."
+ },
+ {
+  "id": 16,
+  "pergunta": "Em 'O Iluminado', qual frase Jack Torrance datilografa repetidamente em suas páginas?",
+  "opcoes": [
+   "All work and no play makes Jack a dull boy",
+   "Here's Johnny",
+   "The shining",
+   "Redrum, redrum, redrum"
+  ],
+  "resposta": 0,
+  "explicacao": "A frase inglesa quer dizer que só trabalhar, sem se divertir, deixa Jack entediante."
+ },
+ {
+  "id": 17,
+  "pergunta": "Quem interpreta o policial John McClane em 'Duro de Matar' (1988)?",
+  "opcoes": [
+   "Sylvester Stallone",
+   "Mel Gibson",
+   "Arnold Schwarzenegger",
+   "Bruce Willis"
+  ],
+  "resposta": 3,
+  "explicacao": "A história acontece no arranha-céu Nakatomi Plaza, em plena véspera de Natal."
+ },
+ {
+  "id": 18,
+  "pergunta": "Qual ator imortalizou a frase 'I'll be back' em 'O Exterminador do Futuro'?",
+  "opcoes": [
+   "Dolph Lundgren",
+   "Jean-Claude Van Damme",
+   "Sylvester Stallone",
+   "Arnold Schwarzenegger"
+  ],
+  "resposta": 3,
+  "explicacao": "A frase aparece no primeiro filme (1984), na cena da delegacia."
+ },
+ {
+  "id": 19,
+  "pergunta": "Como se chama o agente interpretado por Tom Cruise em 'Missão: Impossível'?",
+  "opcoes": [
+   "John Wick",
+   "Ethan Hunt",
+   "James Bond",
+   "Jason Bourne"
+  ],
+  "resposta": 1,
+  "explicacao": "Ethan Hunt chefia a equipe da IMF e Cruise faz boa parte das próprias cenas de risco."
+ },
+ {
+  "id": 20,
+  "pergunta": "Quem interpreta o assassino aposentado John Wick?",
+  "opcoes": [
+   "Matt Damon",
+   "Jason Statham",
+   "Keanu Reeves",
+   "Liam Neeson"
+  ],
+  "resposta": 2,
+  "explicacao": "O primeiro filme, de 2014, nasceu de uma história sobre um cachorrinho."
+ },
+ {
+  "id": 21,
+  "pergunta": "Quem dirigiu 'Gladiador' (2000)?",
+  "opcoes": [
+   "Oliver Stone",
+   "James Cameron",
+   "Michael Bay",
+   "Ridley Scott"
+  ],
+  "resposta": 3,
+  "explicacao": "O filme venceu o Oscar de Melhor Filme e deu a Russell Crowe o de Melhor Ator."
+ },
+ {
+  "id": 22,
+  "pergunta": "Em 'Velozes e Furiosos', qual é o nome do personagem de Vin Diesel?",
+  "opcoes": [
+   "Dominic Toretto",
+   "Roman Pearce",
+   "Luke Hobbs",
+   "Brian O'Conner"
+  ],
+  "resposta": 0,
+  "explicacao": "Dom Toretto vive repetindo que a 'família' é o mais importante."
+ },
+ {
+  "id": 23,
+  "pergunta": "Em qual filme de 1994 um ônibus tem uma bomba que explode se a velocidade cair abaixo de 80 km/h?",
+  "opcoes": [
+   "Um Dia de Fúria",
+   "True Lies",
+   "Velocidade Máxima",
+   "Máquina Mortífera 3"
+  ],
+  "resposta": 2,
+  "explicacao": "No original, o limite é de 50 milhas por hora, o equivalente a cerca de 80 km/h."
+ },
+ {
+  "id": 24,
+  "pergunta": "Quem dirigiu 'Duro de Matar' (1988)?",
+  "opcoes": [
+   "Renny Harlin",
+   "John McTiernan",
+   "Michael Bay",
+   "Paul Verhoeven"
+  ],
+  "resposta": 1,
+  "explicacao": "McTiernan também dirigiu 'Predador' (1987). Renny Harlin dirigiu 'Duro de Matar 2'."
+ },
+ {
+  "id": 25,
+  "pergunta": "Quem interpreta Jason Bourne na trilogia original?",
+  "opcoes": [
+   "Mark Wahlberg",
+   "Tom Cruise",
+   "Jeremy Renner",
+   "Matt Damon"
+  ],
+  "resposta": 3,
+  "explicacao": "Jeremy Renner estrelou apenas o spin-off 'O Legado Bourne' (2012)."
+ },
+ {
+  "id": 26,
+  "pergunta": "Em que ano foi lançado 'Velozes e Furiosos', o primeiro filme da franquia?",
+  "opcoes": [
+   "2003",
+   "2005",
+   "2001",
+   "1999"
+  ],
+  "resposta": 2,
+  "explicacao": "O primeiro filme foi inspirado em uma reportagem sobre corridas de rua."
+ },
+ {
+  "id": 27,
+  "pergunta": "Qual ator interpreta James Bond em 'Cassino Royale' (2006)?",
+  "opcoes": [
+   "Pierce Brosnan",
+   "Daniel Craig",
+   "Sean Connery",
+   "Roger Moore"
+  ],
+  "resposta": 1,
+  "explicacao": "Foi a estreia de Craig como 007, reiniciando a franquia."
+ },
+ {
+  "id": 28,
+  "pergunta": "Qual filme de 1995, dirigido por Michael Mann, reúne Al Pacino e Robert De Niro como policial e ladrão?",
+  "opcoes": [
+   "Os Intocáveis",
+   "Fogo contra Fogo",
+   "Cassino",
+   "Scarface"
+  ],
+  "resposta": 1,
+  "explicacao": "A cena na lanchonete é a primeira em que Pacino e De Niro contracenam juntos."
+ },
+ {
+  "id": 29,
+  "pergunta": "Quem dirigiu 'Caçadores de Emoção' (1991), com surfistas assaltantes de bancos?",
+  "opcoes": [
+   "Kathryn Bigelow",
+   "John Woo",
+   "Tony Scott",
+   "Michael Mann"
+  ],
+  "resposta": 0,
+  "explicacao": "Bigelow seria a primeira mulher a vencer o Oscar de Direção, por 'Guerra ao Terror'."
+ },
+ {
+  "id": 30,
+  "pergunta": "'O Tigre e o Dragão' (2000) foi dirigido por quem?",
+  "opcoes": [
+   "Zhang Yimou",
+   "Wong Kar-wai",
+   "Ang Lee",
+   "John Woo"
+  ],
+  "resposta": 2,
+  "explicacao": "O filme venceu o Oscar de Melhor Filme Estrangeiro."
+ },
+ {
+  "id": 31,
+  "pergunta": "Em 'Missão: Impossível' (1996), quem é revelado como o traidor da equipe?",
+  "opcoes": [
+   "Max",
+   "Eugene Kittridge",
+   "Claire Phelps",
+   "Jim Phelps"
+  ],
+  "resposta": 3,
+  "explicacao": "A revelação surpreendeu fãs da série de TV, em que Phelps era o herói."
+ },
+ {
+  "id": 32,
+  "pergunta": "Em que ano foi lançado 'Rambo: Programado para Matar' (First Blood)?",
+  "opcoes": [
+   "1982",
+   "1988",
+   "1979",
+   "1985"
+  ],
+  "resposta": 0,
+  "explicacao": "O primeiro filme é mais dramático e menos explosivo que as sequências."
+ },
+ {
+  "id": 33,
+  "pergunta": "Como se chama a nave pilotada por Han Solo em 'Star Wars'?",
+  "opcoes": [
+   "Millennium Falcon",
+   "Serenity",
+   "Nostromo",
+   "USS Enterprise"
+  ],
+  "resposta": 0,
+  "explicacao": "No Brasil, é conhecida como Falcão Milenar. Fez a Corrida de Kessel em menos de 12 parsecs."
+ },
+ {
+  "id": 34,
+  "pergunta": "Em 'De Volta para o Futuro', qual carro é transformado em máquina do tempo?",
+  "opcoes": [
+   "Chevrolet Camaro",
+   "Ford Mustang",
+   "Cadillac Eldorado",
+   "DeLorean"
+  ],
+  "resposta": 3,
+  "explicacao": "A viagem no tempo acontece ao atingir 88 milhas por hora."
+ },
+ {
+  "id": 35,
+  "pergunta": "Quem interpreta Neo em 'Matrix'?",
+  "opcoes": [
+   "Brad Pitt",
+   "Laurence Fishburne",
+   "Keanu Reeves",
+   "Hugo Weaving"
+  ],
+  "resposta": 2,
+  "explicacao": "Fishburne é Morpheus e Weaving é o Agente Smith."
+ },
+ {
+  "id": 36,
+  "pergunta": "Quem interpreta a tenente Ellen Ripley na série 'Alien'?",
+  "opcoes": [
+   "Sigourney Weaver",
+   "Linda Hamilton",
+   "Carrie Fisher",
+   "Jodie Foster"
+  ],
+  "resposta": 0,
+  "explicacao": "Ripley é considerada uma das maiores heroínas do cinema de ação e ficção."
+ },
+ {
+  "id": 37,
+  "pergunta": "Quem dirigiu 'Blade Runner' (1982)?",
+  "opcoes": [
+   "Ridley Scott",
+   "George Lucas",
+   "James Cameron",
+   "Steven Spielberg"
+  ],
+  "resposta": 0,
+  "explicacao": "Na estreia foi mal de bilheteria, mas virou cult com o passar dos anos."
+ },
+ {
+  "id": 38,
+  "pergunta": "Em '2001: Uma Odisseia no Espaço', como se chama o computador de bordo?",
+  "opcoes": [
+   "HAL 9000",
+   "JARVIS",
+   "Mother",
+   "Skynet"
+  ],
+  "resposta": 0,
+  "explicacao": "Os fãs notam que H-A-L vem logo antes de I-B-M no alfabeto, mas o autor Arthur C. Clarke negava que fosse intencional."
+ },
+ {
+  "id": 39,
+  "pergunta": "Em que ano foi lançado o primeiro 'Star Wars' (Episódio IV – Uma Nova Esperança)?",
+  "opcoes": [
+   "1977",
+   "1983",
+   "1975",
+   "1980"
+  ],
+  "resposta": 0,
+  "explicacao": "George Lucas quase não conseguiu financiamento; o filme mudou a indústria."
+ },
+ {
+  "id": 40,
+  "pergunta": "Quem dirigiu 'O Exterminador do Futuro' (1984)?",
+  "opcoes": [
+   "Ridley Scott",
+   "James Cameron",
+   "Paul Verhoeven",
+   "John Carpenter"
+  ],
+  "resposta": 1,
+  "explicacao": "Foi o filme que consolidou Cameron como diretor de ficção científica."
+ },
+ {
+  "id": 41,
+  "pergunta": "Em 'Matrix', qual é a cor da pílula que Neo toma para descobrir a verdade?",
+  "opcoes": [
+   "Vermelha",
+   "Amarela",
+   "Verde",
+   "Azul"
+  ],
+  "resposta": 0,
+  "explicacao": "A pílula azul faria Neo voltar à vida comum, sem saber da verdade."
+ },
+ {
+  "id": 42,
+  "pergunta": "Em 'Star Wars: O Império Contra-Ataca' (1980), qual revelação Darth Vader faz a Luke Skywalker?",
+  "opcoes": [
+   "Que Leia é sua irmã",
+   "Que Yoda é seu avô",
+   "Que é seu pai",
+   "Que Han Solo foi capturado"
+  ],
+  "resposta": 2,
+  "explicacao": "A revelação é uma das maiores reviravoltas da história do cinema."
+ },
+ {
+  "id": 43,
+  "pergunta": "Em 'Alien, o Oitavo Passageiro' (1979), como se chama a nave comercial da tripulação?",
+  "opcoes": [
+   "Prometheus",
+   "Sulaco",
+   "Nostromo",
+   "Covenant"
+  ],
+  "resposta": 2,
+  "explicacao": "Sulaco é a nave de 'Aliens, o Resgate' (1986)."
+ },
+ {
+  "id": 44,
+  "pergunta": "Qual romance de Philip K. Dick inspirou 'Blade Runner'?",
+  "opcoes": [
+   "Neuromancer",
+   "Fahrenheit 451",
+   "Eu, Robô",
+   "Androides Sonham com Ovelhas Elétricas?"
+  ],
+  "resposta": 3,
+  "explicacao": "'Neuromancer' é de William Gibson; 'Eu, Robô' é de Isaac Asimov."
+ },
+ {
+  "id": 45,
+  "pergunta": "Quem dirigiu 'Duna' (2021) e 'Blade Runner 2049'?",
+  "opcoes": [
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Alfonso Cuarón",
+   "Denis Villeneuve"
+  ],
+  "resposta": 3,
+  "explicacao": "O cineasta canadense também dirigiu 'A Chegada' (2016)."
+ },
+ {
+  "id": 46,
+  "pergunta": "Quem dirigiu o clássico mudo 'Metrópolis' (1927)?",
+  "opcoes": [
+   "F. W. Murnau",
+   "Robert Wiene",
+   "Fritz Lang",
+   "Georges Méliès"
+  ],
+  "resposta": 2,
+  "explicacao": "A estética futurista de Metrópolis influenciou 'Blade Runner' e 'Star Wars'."
+ },
+ {
+  "id": 47,
+  "pergunta": "Quem interpreta o astronauta Taylor em 'Planeta dos Macacos' (1968)?",
+  "opcoes": [
+   "Charlton Heston",
+   "Kirk Douglas",
+   "Gregory Peck",
+   "Burt Lancaster"
+  ],
+  "resposta": 0,
+  "explicacao": "O final, com a Estátua da Liberdade na praia, é um dos mais famosos do cinema."
+ },
+ {
+  "id": 48,
+  "pergunta": "Qual brinquedo eletrônico E.T. usa para montar seu comunicador em 'E.T. – O Extraterrestre'?",
+  "opcoes": [
+   "Speak & Spell",
+   "Walkman",
+   "Atari 2600",
+   "Simon"
+  ],
+  "resposta": 0,
+  "explicacao": "O Speak & Spell era um brinquedo educativo dos anos 70 que ajudava a soletrar palavras."
+ },
+ {
+  "id": 49,
+  "pergunta": "Quem interpreta Stanley Ipkiss em 'O Máskara' (1994)?",
+  "opcoes": [
+   "Jim Carrey",
+   "Adam Sandler",
+   "Eddie Murphy",
+   "Mike Myers"
+  ],
+  "resposta": 0,
+  "explicacao": "O filme lançou Jim Carrey ao estrelato em 1994, ano de 'Ace Ventura' e 'Debi & Lóide'."
+ },
+ {
+  "id": 50,
+  "pergunta": "Em qual comédia de 1990 um garoto de 8 anos é esquecido em casa e enfrenta dois ladrões?",
+  "opcoes": [
+   "Esqueceram de Mim",
+   "Matilda",
+   "Dennis, o Pimentinha",
+   "Um Tira no Jardim de Infância"
+  ],
+  "resposta": 0,
+  "explicacao": "Macaulay Culkin virou astro mundial com o papel de Kevin McCallister."
+ },
+ {
+  "id": 51,
+  "pergunta": "Em 'Se Beber, Não Case!' (2009), em que cidade acontece a despedida de solteiro?",
+  "opcoes": [
+   "Cancún",
+   "Las Vegas",
+   "Nova York",
+   "Miami"
+  ],
+  "resposta": 1,
+  "explicacao": "Os amigos acordam sem lembrar de nada e perdem o noivo."
+ },
+ {
+  "id": 52,
+  "pergunta": "Quem interpreta Austin Powers, o espião de óculos e dentes tortos?",
+  "opcoes": [
+   "Will Ferrell",
+   "Mike Myers",
+   "Ben Stiller",
+   "Jim Carrey"
+  ],
+  "resposta": 1,
+  "explicacao": "Myers também faz o vilão Dr. Evil e outros personagens na série."
+ },
+ {
+  "id": 53,
+  "pergunta": "Qual comediante interpreta toda a família Klump em 'O Professor Aloprado' (1996)?",
+  "opcoes": [
+   "Eddie Murphy",
+   "Martin Lawrence",
+   "Will Smith",
+   "Chris Rock"
+  ],
+  "resposta": 0,
+  "explicacao": "A maquiagem rendeu ao filme o Oscar de Melhor Maquiagem."
+ },
+ {
+  "id": 54,
+  "pergunta": "Quem interpreta Ferris Bueller em 'Curtindo a Vida Adoidado' (1986)?",
+  "opcoes": [
+   "Judd Nelson",
+   "Anthony Michael Hall",
+   "John Cusack",
+   "Matthew Broderick"
+  ],
+  "resposta": 3,
+  "explicacao": "Ferris quebra a quarta parede, falando diretamente com o público."
+ },
+ {
+  "id": 55,
+  "pergunta": "Em 'Meninas Malvadas' (2004), qual atriz interpreta Cady Heron?",
+  "opcoes": [
+   "Rachel McAdams",
+   "Lacey Chabert",
+   "Lindsay Lohan",
+   "Amanda Seyfried"
+  ],
+  "resposta": 2,
+  "explicacao": "O roteiro é de Tina Fey, baseado em um livro de não ficção sobre adolescentes."
+ },
+ {
+  "id": 56,
+  "pergunta": "Qual comédia de 1980 traz a frase 'Não me chame de Shirley'?",
+  "opcoes": [
+   "Top Secret!",
+   "Apertem os Cintos... O Piloto Sumiu!",
+   "Os Irmãos Cara de Pau",
+   "Corra que a Polícia Vem Aí!"
+  ],
+  "resposta": 1,
+  "explicacao": "É uma paródia de filmes-catástrofe, cheia de piadas rápidas."
+ },
+ {
+  "id": 57,
+  "pergunta": "Quem dirigiu 'Curtindo a Vida Adoidado' (1986)?",
+  "opcoes": [
+   "Rob Reiner",
+   "Harold Ramis",
+   "John Hughes",
+   "Ivan Reitman"
+  ],
+  "resposta": 2,
+  "explicacao": "Hughes também dirigiu 'Clube dos Cinco' e escreveu 'Esqueceram de Mim'."
+ },
+ {
+  "id": 58,
+  "pergunta": "Qual comediante britânico criou e interpreta o desajeitado Mr. Bean?",
+  "opcoes": [
+   "Hugh Laurie",
+   "Sacha Baron Cohen",
+   "Rowan Atkinson",
+   "John Cleese"
+  ],
+  "resposta": 2,
+  "explicacao": "Mr. Bean quase não fala; a comédia é quase toda de mímica."
+ },
+ {
+  "id": 59,
+  "pergunta": "Em 'Harry & Sally – Feitos um para o Outro' (1989), qual cena famosa acontece numa lanchonete?",
+  "opcoes": [
+   "Harry derruba uma bandeja",
+   "Os dois dançam em cima da mesa",
+   "Harry pede Sally em casamento",
+   "Sally finge um orgasmo na frente de todos"
+  ],
+  "resposta": 3,
+  "explicacao": "A fala 'Quero o mesmo que ela pediu' foi improvisada pela mãe do diretor Rob Reiner."
+ },
+ {
+  "id": 60,
+  "pergunta": "'Em Busca do Cálice Sagrado' (1975) é um filme de qual grupo de comédia?",
+  "opcoes": [
+   "Os Trapalhões",
+   "Irmãos Marx",
+   "Monty Python",
+   "Saturday Night Live"
+  ],
+  "resposta": 2,
+  "explicacao": "Os cocos batendo foram usados no lugar dos cavalos por falta de orçamento."
+ },
+ {
+  "id": 61,
+  "pergunta": "Em 'O Grande Lebowski' (1998), qual é o apelido do protagonista interpretado por Jeff Bridges?",
+  "opcoes": [
+   "Walter",
+   "Maude",
+   "The Dude",
+   "Donny"
+  ],
+  "resposta": 2,
+  "explicacao": "O personagem é famoso por seu roupão, suas bebidas e seu tapete."
+ },
+ {
+  "id": 62,
+  "pergunta": "Quem dirigiu 'O Grande Lebowski'?",
+  "opcoes": [
+   "Judd Apatow",
+   "Wes Anderson",
+   "Quentin Tarantino",
+   "Joel e Ethan Coen"
+  ],
+  "resposta": 3,
+  "explicacao": "Os irmãos Coen também fizeram 'Fargo' e 'Onde os Fracos Não Têm Vez'."
+ },
+ {
+  "id": 63,
+  "pergunta": "Qual personagem é o cowboy de brinquedo mais famoso da Pixar, líder dos brinquedos de Andy?",
+  "opcoes": [
+   "Woody",
+   "Slinky",
+   "Rex",
+   "Buzz Lightyear"
+  ],
+  "resposta": 0,
+  "explicacao": "Woody é dublado por Tom Hanks na versão original."
+ },
+ {
+  "id": 64,
+  "pergunta": "Em 'Procurando Nemo', qual peixinho esquecido ajuda Marlin na busca pelo filho?",
+  "opcoes": [
+   "Bruce",
+   "Crush",
+   "Dory",
+   "Gill"
+  ],
+  "resposta": 2,
+  "explicacao": "Dory ganhou o próprio filme, 'Procurando Dory', em 2016."
+ },
+ {
+  "id": 65,
+  "pergunta": "Qual leão é o protagonista de 'O Rei Leão'?",
+  "opcoes": [
+   "Simba",
+   "Nala",
+   "Mufasa",
+   "Scar"
+  ],
+  "resposta": 0,
+  "explicacao": "Mufasa é o pai de Simba e Scar é seu tio."
+ },
+ {
+  "id": 66,
+  "pergunta": "Qual personagem é o fiel e tagarela companheiro de Shrek?",
+  "opcoes": [
+   "Lorde Farquaad",
+   "Pinóquio",
+   "Gato de Botas",
+   "Burro"
+  ],
+  "resposta": 3,
+  "explicacao": "Na versão original, o Burro é dublado por Eddie Murphy."
+ },
+ {
+  "id": 67,
+  "pergunta": "Em 'Up – Altas Aventuras', como Carl faz sua casa voar?",
+  "opcoes": [
+   "Com hélices de helicóptero",
+   "Com um furacão",
+   "Com foguetes",
+   "Com milhares de balões"
+  ],
+  "resposta": 3,
+  "explicacao": "A abertura sobre a vida de Carl e Ellie emociona plateias do mundo todo."
+ },
+ {
+  "id": 68,
+  "pergunta": "Quem dirigiu 'A Viagem de Chihiro' (2001)?",
+  "opcoes": [
+   "Satoshi Kon",
+   "Mamoru Hosoda",
+   "Hayao Miyazaki",
+   "Isao Takahata"
+  ],
+  "resposta": 2,
+  "explicacao": "Venceu o Oscar de Melhor Animação em 2003."
+ },
+ {
+  "id": 69,
+  "pergunta": "'Meu Amigo Totoro' foi produzido por qual estúdio japonês?",
+  "opcoes": [
+   "Pixar",
+   "Studio Ghibli",
+   "Toei Animation",
+   "DreamWorks"
+  ],
+  "resposta": 1,
+  "explicacao": "O gatinho-ônibus e Totoro viraram o símbolo do Studio Ghibli."
+ },
+ {
+  "id": 70,
+  "pergunta": "Qual foi o primeiro longa-metragem totalmente animado por computador, lançado em 1995?",
+  "opcoes": [
+   "Formiguinhaz",
+   "Shrek",
+   "Toy Story",
+   "Vida de Inseto"
+  ],
+  "resposta": 2,
+  "explicacao": "Foi o primeiro longa da Pixar, com direção de John Lasseter."
+ },
+ {
+  "id": 71,
+  "pergunta": "Em 'Divertida Mente' (2015), qual emoção lidera a equipe dentro da mente de Riley?",
+  "opcoes": [
+   "Tristeza",
+   "Alegria",
+   "Nojinho",
+   "Raiva"
+  ],
+  "resposta": 1,
+  "explicacao": "As outras emoções são Tristeza, Raiva, Medo e Nojinho."
+ },
+ {
+  "id": 72,
+  "pergunta": "Em 'Ratatouille' (2007), qual é o nome do rato que sonha em ser chef?",
+  "opcoes": [
+   "Emile",
+   "Linguini",
+   "Rémy",
+   "Skinner"
+  ],
+  "resposta": 2,
+  "explicacao": "Emile é irmão de Rémy; Linguini e Skinner são humanos."
+ },
+ {
+  "id": 73,
+  "pergunta": "Em 'WALL-E', qual é o trabalho do pequeno robô na Terra abandonada?",
+  "opcoes": [
+   "Regar plantas",
+   "Compactar lixo",
+   "Consertar naves",
+   "Vigiar a cidade"
+  ],
+  "resposta": 1,
+  "explicacao": "O robô encontra uma plantinha e muda o destino da humanidade."
+ },
+ {
+  "id": 74,
+  "pergunta": "Em que ano foi lançado 'O Rei Leão' original?",
+  "opcoes": [
+   "1996",
+   "1994",
+   "1992",
+   "1998"
+  ],
+  "resposta": 1,
+  "explicacao": "A versão em computação gráfica, mais realista, chegou em 2019."
+ },
+ {
+  "id": 75,
+  "pergunta": "Qual foi o primeiro longa-metragem animado indicado ao Oscar de Melhor Filme?",
+  "opcoes": [
+   "O Rei Leão",
+   "Aladdin",
+   "Toy Story",
+   "A Bela e a Fera"
+  ],
+  "resposta": 3,
+  "explicacao": "A indicação aconteceu na cerimônia de 1992."
+ },
+ {
+  "id": 76,
+  "pergunta": "Qual animação de 1988, de Isao Takahata, acompanha dois irmãos durante a Segunda Guerra no Japão?",
+  "opcoes": [
+   "Princesa Mononoke",
+   "O Túmulo dos Vagalumes",
+   "Meu Amigo Totoro",
+   "Akira"
+  ],
+  "resposta": 1,
+  "explicacao": "'Meu Amigo Totoro' e 'Akira' também são de 1988, mas contam outras histórias."
+ },
+ {
+  "id": 77,
+  "pergunta": "Quem dirigiu o primeiro 'Toy Story' (1995)?",
+  "opcoes": [
+   "Pete Docter",
+   "John Lasseter",
+   "Brad Bird",
+   "Andrew Stanton"
+  ],
+  "resposta": 1,
+  "explicacao": "Lasseter recebeu um Oscar especial pela conquista."
+ },
+ {
+  "id": 78,
+  "pergunta": "Qual foi o primeiro longa-metragem de animação da Disney, lançado em 1937?",
+  "opcoes": [
+   "Bambi",
+   "Branca de Neve e os Sete Anões",
+   "Pinóquio",
+   "Cinderela"
+  ],
+  "resposta": 1,
+  "explicacao": "Na época foi chamado de 'a loucura de Disney' por ser tão ousado."
+ },
+ {
+  "id": 79,
+  "pergunta": "Qual é o nome da escola de magia frequentada por Harry Potter?",
+  "opcoes": [
+   "Beauxbatons",
+   "Durmstrang",
+   "Ilvermorny",
+   "Hogwarts"
+  ],
+  "resposta": 3,
+  "explicacao": "As outras três são escolas de magia da França, do norte da Europa e dos EUA."
+ },
+ {
+  "id": 80,
+  "pergunta": "Em 'O Senhor dos Anéis', qual hobbit recebe a missão de levar o Anel até a Montanha da Perdição?",
+  "opcoes": [
+   "Bilbo",
+   "Sam",
+   "Pippin",
+   "Frodo"
+  ],
+  "resposta": 3,
+  "explicacao": "Frodo herda o Anel do tio Bilbo."
+ },
+ {
+  "id": 81,
+  "pergunta": "Quem interpreta o capitão Jack Sparrow em 'Piratas do Caribe'?",
+  "opcoes": [
+   "Brad Pitt",
+   "Orlando Bloom",
+   "Johnny Depp",
+   "Geoffrey Rush"
+  ],
+  "resposta": 2,
+  "explicacao": "Orlando Bloom é Will Turner e Geoffrey Rush é o capitão Barbossa."
+ },
+ {
+  "id": 82,
+  "pergunta": "Qual é a profissão de Indiana Jones?",
+  "opcoes": [
+   "Piloto",
+   "Geólogo",
+   "Arqueólogo",
+   "Detetive"
+  ],
+  "resposta": 2,
+  "explicacao": "Indy dá aulas de arqueologia entre uma aventura e outra."
+ },
+ {
+  "id": 83,
+  "pergunta": "Em 'Harry Potter', como se chama o esporte jogado sobre vassouras?",
+  "opcoes": [
+   "Gobstones",
+   "Xadrez de Bruxo",
+   "Snitchball",
+   "Quadribol"
+  ],
+  "resposta": 3,
+  "explicacao": "O objetivo do jogo é pegar o Pomo de Ouro."
+ },
+ {
+  "id": 84,
+  "pergunta": "Quem dirigiu a trilogia cinematográfica 'O Senhor dos Anéis'?",
+  "opcoes": [
+   "Peter Jackson",
+   "Tim Burton",
+   "Chris Columbus",
+   "Steven Spielberg"
+  ],
+  "resposta": 0,
+  "explicacao": "As filmagens aconteceram na Nova Zelândia, terra natal de Jackson."
+ },
+ {
+  "id": 85,
+  "pergunta": "No primeiro filme de 'As Crônicas de Nárnia', por onde as crianças chegam ao mundo mágico?",
+  "opcoes": [
+   "Por um livro",
+   "Por uma porta no jardim",
+   "Por um espelho",
+   "Por um guarda-roupa"
+  ],
+  "resposta": 3,
+  "explicacao": "O guarda-roupa pertence ao professor Digory Kirke."
+ },
+ {
+  "id": 86,
+  "pergunta": "Qual ator interpreta Indiana Jones nos filmes clássicos?",
+  "opcoes": [
+   "Tom Selleck",
+   "Kurt Russell",
+   "Harrison Ford",
+   "Sean Connery"
+  ],
+  "resposta": 2,
+  "explicacao": "Sean Connery interpretou o pai de Indy em 'A Última Cruzada'."
+ },
+ {
+  "id": 87,
+  "pergunta": "Qual ator interpreta o mago Gandalf em 'O Senhor dos Anéis'?",
+  "opcoes": [
+   "Patrick Stewart",
+   "Ian Holm",
+   "Christopher Lee",
+   "Ian McKellen"
+  ],
+  "resposta": 3,
+  "explicacao": "Christopher Lee é Saruman e Ian Holm é o velho Bilbo."
+ },
+ {
+  "id": 88,
+  "pergunta": "Em que ano foi lançado 'Harry Potter e a Pedra Filosofal' (ano de lançamento original)?",
+  "opcoes": [
+   "2001",
+   "2003",
+   "2005",
+   "1999"
+  ],
+  "resposta": 0,
+  "explicacao": "Foi o primeiro de oito filmes da saga."
+ },
+ {
+  "id": 89,
+  "pergunta": "Em 'Os Caçadores da Arca Perdida' (1981), o que Indiana Jones procura?",
+  "opcoes": [
+   "O Santo Graal",
+   "As Pedras de Sankara",
+   "A Arca da Aliança",
+   "A Caveira de Cristal"
+  ],
+  "resposta": 2,
+  "explicacao": "O Santo Graal é o objetivo de 'A Última Cruzada'."
+ },
+ {
+  "id": 90,
+  "pergunta": "Em 'Piratas do Caribe', qual é o nome do navio de Jack Sparrow?",
+  "opcoes": [
+   "Holandês Voador",
+   "Pérola Negra",
+   "Vingança da Rainha Anne",
+   "Interceptor"
+  ],
+  "resposta": 1,
+  "explicacao": "O navio é amaldiçoado e tripulado por piratas que não podem morrer."
+ },
+ {
+  "id": 91,
+  "pergunta": "Quantos filmes compõem a saga principal de 'Harry Potter' no cinema?",
+  "opcoes": [
+   "8",
+   "10",
+   "7",
+   "9"
+  ],
+  "resposta": 0,
+  "explicacao": "O último livro foi dividido em duas partes para o cinema."
+ },
+ {
+  "id": 92,
+  "pergunta": "Em 'A Princesa Prometida' (1987), quem diz 'Você matou meu pai. Prepare-se para morrer'?",
+  "opcoes": [
+   "Westley",
+   "Fezzik",
+   "Vizzini",
+   "Inigo Montoya"
+  ],
+  "resposta": 3,
+  "explicacao": "A fala virou uma das mais citadas do cinema de aventura."
+ },
+ {
+  "id": 93,
+  "pergunta": "Quem dirigiu 'Jumanji' (1995), com Robin Williams?",
+  "opcoes": [
+   "Robert Zemeckis",
+   "Chris Columbus",
+   "Joe Johnston",
+   "Steven Spielberg"
+  ],
+  "resposta": 2,
+  "explicacao": "Johnston também dirigiu 'Capitão América: O Primeiro Vingador'."
+ },
+ {
+  "id": 94,
+  "pergunta": "Qual cineasta mexicano dirigiu 'O Labirinto do Fauno' (2006)?",
+  "opcoes": [
+   "Alejandro G. Iñárritu",
+   "Carlos Reygadas",
+   "Alfonso Cuarón",
+   "Guillermo del Toro"
+  ],
+  "resposta": 3,
+  "explicacao": "Del Toro venceu o Oscar de Melhor Direção por 'A Forma da Água' (2017)."
+ },
+ {
+  "id": 95,
+  "pergunta": "Quem interpreta Willy Wonka em 'A Fantástica Fábrica de Chocolate' (1971)?",
+  "opcoes": [
+   "Johnny Depp",
+   "Robin Williams",
+   "Timothée Chalamet",
+   "Gene Wilder"
+  ],
+  "resposta": 3,
+  "explicacao": "Depp interpretou o personagem na versão de 2005 e Chalamet em 'Wonka' (2023)."
+ },
+ {
+  "id": 96,
+  "pergunta": "Quem interpreta Hannibal Lecter em 'O Silêncio dos Inocentes' (1991)?",
+  "opcoes": [
+   "Anthony Hopkins",
+   "Gary Oldman",
+   "Ralph Fiennes",
+   "Kevin Spacey"
+  ],
+  "resposta": 0,
+  "explicacao": "Hopkins aparece em cena por menos de 25 minutos e ganhou o Oscar."
+ },
+ {
+  "id": 97,
+  "pergunta": "Qual é a frase mais famosa do menino em 'O Sexto Sentido' (1999)?",
+  "opcoes": [
+   "Eles estão chegando",
+   "Eu vejo gente morta",
+   "Estou com medo do escuro",
+   "Tem alguém aqui"
+  ],
+  "resposta": 1,
+  "explicacao": "O filme termina com uma das reviravoltas mais comentadas do cinema."
+ },
+ {
+  "id": 98,
+  "pergunta": "Qual é a primeira regra do 'Clube da Luta'?",
+  "opcoes": [
+   "Nunca recuar",
+   "Não falar sobre o Clube da Luta",
+   "Nunca revelar o nome",
+   "Sempre usar luvas"
+  ],
+  "resposta": 1,
+  "explicacao": "A segunda regra é... a mesma da primeira."
+ },
+ {
+  "id": 99,
+  "pergunta": "Quem interpreta Tyler Durden em 'Clube da Luta'?",
+  "opcoes": [
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Matt Damon",
+   "Edward Norton"
+  ],
+  "resposta": 1,
+  "explicacao": "Edward Norton interpreta o narrador sem nome."
+ },
+ {
+  "id": 100,
+  "pergunta": "Quem dirigiu 'Clube da Luta' (1999)?",
+  "opcoes": [
+   "Christopher Nolan",
+   "Darren Aronofsky",
+   "M. Night Shyamalan",
+   "David Fincher"
+  ],
+  "resposta": 3,
+  "explicacao": "Fincher também dirigiu 'Zodíaco' e 'A Rede Social'."
+ },
+ {
+  "id": 101,
+  "pergunta": "Qual cineasta ficou conhecido como o 'Mestre do Suspense'?",
+  "opcoes": [
+   "Fritz Lang",
+   "Orson Welles",
+   "Alfred Hitchcock",
+   "Billy Wilder"
+  ],
+  "resposta": 2,
+  "explicacao": "Hitchcock aparecia em pequenas pontas nos próprios filmes."
+ },
+ {
+  "id": 102,
+  "pergunta": "Em 'Os Suspeitos' (1995), quem é revelado como o misterioso Keyser Söze?",
+  "opcoes": [
+   "Dave Kujan",
+   "Verbal Kint",
+   "Dean Keaton",
+   "Fred Fenster"
+  ],
+  "resposta": 1,
+  "explicacao": "Kevin Spacey ganhou o Oscar de Ator Coadjuvante pelo papel."
+ },
+ {
+  "id": 103,
+  "pergunta": "Em 'A Origem' (2010), qual objeto Cobb usa como totem?",
+  "opcoes": [
+   "Uma moeda",
+   "Um dado",
+   "Um pião",
+   "Uma chave"
+  ],
+  "resposta": 2,
+  "explicacao": "Se o pião não parar de girar, Cobb sabe que ainda está dentro de um sonho."
+ },
+ {
+  "id": 104,
+  "pergunta": "Quem interpreta Tom Ripley em 'O Talentoso Ripley' (1999)?",
+  "opcoes": [
+   "Jude Law",
+   "Matt Damon",
+   "Philip Seymour Hoffman",
+   "Leonardo DiCaprio"
+  ],
+  "resposta": 1,
+  "explicacao": "Jude Law, que faz Dickie Greenleaf, foi indicado ao Oscar pelo filme."
+ },
+ {
+  "id": 105,
+  "pergunta": "Quem escreveu e dirigiu 'Corra!' (2017)?",
+  "opcoes": [
+   "Ari Aster",
+   "Jordan Peele",
+   "James Wan",
+   "M. Night Shyamalan"
+  ],
+  "resposta": 1,
+  "explicacao": "Peele venceu o Oscar de Melhor Roteiro Original pelo filme."
+ },
+ {
+  "id": 106,
+  "pergunta": "Em 'Janela Indiscreta' (1954), qual ator interpreta o fotógrafo que espia os vizinhos?",
+  "opcoes": [
+   "Henry Fonda",
+   "Gregory Peck",
+   "James Stewart",
+   "Cary Grant"
+  ],
+  "resposta": 2,
+  "explicacao": "Quase todo o filme se passa dentro do apartamento do personagem."
+ },
+ {
+  "id": 107,
+  "pergunta": "Qual filme sul-coreano venceu o Oscar de Melhor Filme em 2020?",
+  "opcoes": [
+   "Memórias de um Assassino",
+   "Oldboy",
+   "Parasita",
+   "Invasão Zumbi"
+  ],
+  "resposta": 2,
+  "explicacao": "Foi o primeiro filme em língua não inglesa a vencer a categoria principal."
+ },
+ {
+  "id": 108,
+  "pergunta": "Qual filme de Hitchcock (1958) tem um detetive que sofre de medo de altura?",
+  "opcoes": [
+   "Um Corpo que Cai",
+   "Disque M para Matar",
+   "Os Pássaros",
+   "Intriga Internacional"
+  ],
+  "resposta": 0,
+  "explicacao": "No original, chama-se 'Vertigo'."
+ },
+ {
+  "id": 109,
+  "pergunta": "Quem dirigiu 'Amnésia' (Memento, 2000), contado em ordem cronológica inversa?",
+  "opcoes": [
+   "Denis Villeneuve",
+   "Christopher Nolan",
+   "David Lynch",
+   "Darren Aronofsky"
+  ],
+  "resposta": 1,
+  "explicacao": "Foi o segundo longa de Nolan e abriu as portas de Hollywood para ele."
+ },
+ {
+  "id": 110,
+  "pergunta": "Qual filme de David Lynch (2001) é um mistério ambientado em Hollywood?",
+  "opcoes": [
+   "Veludo Azul",
+   "Coração Selvagem",
+   "Estrada Perdida",
+   "Cidade dos Sonhos"
+  ],
+  "resposta": 3,
+  "explicacao": "No original, 'Mulholland Drive' é o nome de uma estrada de Los Angeles."
+ },
+ {
+  "id": 111,
+  "pergunta": "Qual clássico de 1939 traz Dorothy, o Espantalho e a Estrada de Tijolos Amarelos?",
+  "opcoes": [
+   "E o Vento Levou",
+   "O Mágico de Oz",
+   "Alice no País das Maravilhas",
+   "Mary Poppins"
+  ],
+  "resposta": 1,
+  "explicacao": "O filme começa em preto e branco e vira colorido quando Dorothy chega a Oz."
+ },
+ {
+  "id": 112,
+  "pergunta": "Quem criou o personagem 'O Vagabundo' (Carlitos)?",
+  "opcoes": [
+   "Charlie Chaplin",
+   "Buster Keaton",
+   "Groucho Marx",
+   "Harold Lloyd"
+  ],
+  "resposta": 0,
+  "explicacao": "Carlitos usa bengala, chapéu-coco e um bigodinho inconfundível."
+ },
+ {
+  "id": 113,
+  "pergunta": "Qual atriz interpreta Holly Golightly em 'Bonequinha de Luxo' (1961)?",
+  "opcoes": [
+   "Grace Kelly",
+   "Elizabeth Taylor",
+   "Marilyn Monroe",
+   "Audrey Hepburn"
+  ],
+  "resposta": 3,
+  "explicacao": "A cena da personagem comendo um croissant diante da vitrine da Tiffany é icônica."
+ },
+ {
+  "id": 114,
+  "pergunta": "Em 'Casablanca' (1942), qual ator interpreta Rick Blaine, dono do bar?",
+  "opcoes": [
+   "Humphrey Bogart",
+   "Cary Grant",
+   "James Stewart",
+   "Clark Gable"
+  ],
+  "resposta": 0,
+  "explicacao": "A fala 'Sempre teremos Paris' é uma das mais lembradas do filme."
+ },
+ {
+  "id": 115,
+  "pergunta": "Em que ano foi lançado 'E o Vento Levou'?",
+  "opcoes": [
+   "1936",
+   "1939",
+   "1945",
+   "1942"
+  ],
+  "resposta": 1,
+  "explicacao": "1939 é considerado um dos maiores anos do cinema clássico americano."
+ },
+ {
+  "id": 116,
+  "pergunta": "Quem dirigiu 'Cidadão Kane' (1941)?",
+  "opcoes": [
+   "Billy Wilder",
+   "John Ford",
+   "Orson Welles",
+   "Alfred Hitchcock"
+  ],
+  "resposta": 2,
+  "explicacao": "Welles tinha só 25 anos e também protagonizou o filme."
+ },
+ {
+  "id": 117,
+  "pergunta": "Qual ator dança com um guarda-chuva na cena mais famosa de 'Cantando na Chuva' (1952)?",
+  "opcoes": [
+   "Gene Kelly",
+   "Frank Sinatra",
+   "Fred Astaire",
+   "Dean Martin"
+  ],
+  "resposta": 0,
+  "explicacao": "Kelly co-dirigiu o filme com Stanley Donen."
+ },
+ {
+  "id": 118,
+  "pergunta": "Quem dirigiu 'Os Sete Samurais' (1954)?",
+  "opcoes": [
+   "Akira Kurosawa",
+   "Kenji Mizoguchi",
+   "Hayao Miyazaki",
+   "Yasujiro Ozu"
+  ],
+  "resposta": 0,
+  "explicacao": "O filme inspirou 'Sete Homens e um Destino'."
+ },
+ {
+  "id": 119,
+  "pergunta": "Qual é a última palavra dita por Charles Foster Kane em 'Cidadão Kane'?",
+  "opcoes": [
+   "Rosebud",
+   "Susan",
+   "Xanadu",
+   "Mary"
+  ],
+  "resposta": 0,
+  "explicacao": "O mistério sobre 'Rosebud' move toda a investigação do filme."
+ },
+ {
+  "id": 120,
+  "pergunta": "No início de 'Tempos Modernos' (1936), o que Carlitos faz na fábrica?",
+  "opcoes": [
+   "Opera uma prensa de metal",
+   "Dirige uma locomotiva",
+   "Aperta parafusos em uma linha de montagem",
+   "Cozinha para os operários"
+  ],
+  "resposta": 2,
+  "explicacao": "O filme critica a desumanização do trabalho industrial."
+ },
+ {
+  "id": 121,
+  "pergunta": "Quem interpreta o jurado nº 8 em '12 Homens e uma Sentença' (1957)?",
+  "opcoes": [
+   "James Stewart",
+   "Henry Fonda",
+   "Spencer Tracy",
+   "Gregory Peck"
+  ],
+  "resposta": 1,
+  "explicacao": "Quase todo o filme se passa em uma única sala."
+ },
+ {
+  "id": 122,
+  "pergunta": "Quem dirigiu 'Lawrence da Arábia' (1962)?",
+  "opcoes": [
+   "Elia Kazan",
+   "David Lean",
+   "John Huston",
+   "William Wyler"
+  ],
+  "resposta": 1,
+  "explicacao": "Lean também dirigiu 'Doutor Jivago' e 'A Ponte do Rio Kwai'."
+ },
+ {
+  "id": 123,
+  "pergunta": "Qual filme de Billy Wilder (1950) é narrado por um roteirista já morto?",
+  "opcoes": [
+   "Se Meu Apartamento Falasse",
+   "Quanto Mais Quente Melhor",
+   "Crepúsculo dos Deuses",
+   "Pacto de Sangue"
+  ],
+  "resposta": 2,
+  "explicacao": "No original, 'Sunset Boulevard'; o filme mostra o lado sombrio de Hollywood."
+ },
+ {
+  "id": 124,
+  "pergunta": "Qual filme neorrealista italiano de Vittorio De Sica (1948) acompanha um pai e seu filho em busca de uma bicicleta roubada?",
+  "opcoes": [
+   "Roma, Cidade Aberta",
+   "Amarcord",
+   "Ladrões de Bicicleta",
+   "A Doce Vida"
+  ],
+  "resposta": 2,
+  "explicacao": "'A Doce Vida' e 'Amarcord' são de Fellini; 'Roma, Cidade Aberta' é de Rossellini."
+ },
+ {
+  "id": 125,
+  "pergunta": "Qual foi o primeiro filme sonoro de grande sucesso, lançado em 1927?",
+  "opcoes": [
+   "O Cantor de Jazz",
+   "Metrópolis",
+   "Aurora",
+   "Luzes da Cidade"
+  ],
+  "resposta": 0,
+  "explicacao": "A era do cinema mudo começou a acabar com ele."
+ },
+ {
+  "id": 126,
+  "pergunta": "Quem interpreta Tony Stark, o Homem de Ferro, no Universo Cinematográfico Marvel?",
+  "opcoes": [
+   "Robert Downey Jr.",
+   "Mark Ruffalo",
+   "Chris Hemsworth",
+   "Chris Evans"
+  ],
+  "resposta": 0,
+  "explicacao": "Evans é o Capitão América, Hemsworth é Thor e Ruffalo é o Hulk."
+ },
+ {
+  "id": 127,
+  "pergunta": "Qual é o planeta natal do Superman?",
+  "opcoes": [
+   "Marte",
+   "Tatooine",
+   "Krypton",
+   "Asgard"
+  ],
+  "resposta": 2,
+  "explicacao": "O nome kryptoniano do herói é Kal-El."
+ },
+ {
+  "id": 128,
+  "pergunta": "Em 'Vingadores: Guerra Infinita', qual vilão busca reunir as Joias do Infinito?",
+  "opcoes": [
+   "Thanos",
+   "Loki",
+   "Ultron",
+   "Hela"
+  ],
+  "resposta": 0,
+  "explicacao": "Thanos é interpretado por Josh Brolin."
+ },
+ {
+  "id": 129,
+  "pergunta": "Em 'Guardiões da Galáxia', qual personagem só consegue dizer 'Eu sou o Groot'?",
+  "opcoes": [
+   "Groot",
+   "Drax",
+   "Rocket",
+   "Gamora"
+  ],
+  "resposta": 0,
+  "explicacao": "Groot é uma árvore alienígena; Rocket é um guaxinim geneticamente modificado."
+ },
+ {
+  "id": 130,
+  "pergunta": "Quem interpreta Wolverine nos filmes dos X-Men?",
+  "opcoes": [
+   "Hugh Jackman",
+   "Ryan Reynolds",
+   "Ian McKellen",
+   "Patrick Stewart"
+  ],
+  "resposta": 0,
+  "explicacao": "Jackman viveu o personagem por mais de 15 anos."
+ },
+ {
+  "id": 131,
+  "pergunta": "Quem interpreta T'Challa em 'Pantera Negra' (2018)?",
+  "opcoes": [
+   "Anthony Mackie",
+   "Chadwick Boseman",
+   "Idris Elba",
+   "Michael B. Jordan"
+  ],
+  "resposta": 1,
+  "explicacao": "O filme foi o primeiro de super-heróis indicado ao Oscar de Melhor Filme."
+ },
+ {
+  "id": 132,
+  "pergunta": "Qual ator ganhou um Oscar póstumo por viver o Coringa em 2008?",
+  "opcoes": [
+   "Heath Ledger",
+   "Jack Nicholson",
+   "Joaquin Phoenix",
+   "Jared Leto"
+  ],
+  "resposta": 0,
+  "explicacao": "Joaquin Phoenix venceu o Oscar de Melhor Ator por 'Coringa' (2019)."
+ },
+ {
+  "id": 133,
+  "pergunta": "Qual é o nome do martelo de Thor?",
+  "opcoes": [
+   "Mjölnir",
+   "Gungnir",
+   "Stormbreaker",
+   "Excalibur"
+  ],
+  "resposta": 0,
+  "explicacao": "Stormbreaker é o machado que Thor forja mais tarde, em 'Guerra Infinita'."
+ },
+ {
+  "id": 134,
+  "pergunta": "Qual atriz interpreta a Mulher-Maravilha no cinema a partir de 2016?",
+  "opcoes": [
+   "Scarlett Johansson",
+   "Margot Robbie",
+   "Brie Larson",
+   "Gal Gadot"
+  ],
+  "resposta": 3,
+  "explicacao": "Gadot estreou como Diana em 'Batman vs Superman'."
+ },
+ {
+  "id": 135,
+  "pergunta": "Qual foi o primeiro filme do Universo Cinematográfico Marvel?",
+  "opcoes": [
+   "Capitão América: O Primeiro Vingador",
+   "Thor",
+   "O Incrível Hulk",
+   "Homem de Ferro"
+  ],
+  "resposta": 3,
+  "explicacao": "Lançado em 2008, deu início à chamada Saga do Infinito."
+ },
+ {
+  "id": 136,
+  "pergunta": "Quem interpretou o Superman em 'Superman: O Filme' (1978)?",
+  "opcoes": [
+   "Christopher Reeve",
+   "Brandon Routh",
+   "Henry Cavill",
+   "Dean Cain"
+  ],
+  "resposta": 0,
+  "explicacao": "O slogan do filme era: 'Você vai acreditar que um homem pode voar'."
+ },
+ {
+  "id": 137,
+  "pergunta": "Quem dirigiu 'Batman' (1989), com Michael Keaton?",
+  "opcoes": [
+   "Tim Burton",
+   "Christopher Nolan",
+   "Joel Schumacher",
+   "Zack Snyder"
+  ],
+  "resposta": 0,
+  "explicacao": "Jack Nicholson interpretou o Coringa nesse filme."
+ },
+ {
+  "id": 138,
+  "pergunta": "Quem dirigiu 'Vingadores: Ultimato' (2019)?",
+  "opcoes": [
+   "Jon Favreau",
+   "Joss Whedon",
+   "James Gunn",
+   "Anthony e Joe Russo"
+  ],
+  "resposta": 3,
+  "explicacao": "Os irmãos Russo também dirigiram 'Guerra Civil' e 'Guerra Infinita'."
+ },
+ {
+  "id": 139,
+  "pergunta": "Quem dirigiu 'Os Vingadores' (2012)?",
+  "opcoes": [
+   "Zack Snyder",
+   "Jon Favreau",
+   "Sam Raimi",
+   "Joss Whedon"
+  ],
+  "resposta": 3,
+  "explicacao": "Foi o primeiro grande encontro de heróis da Marvel no cinema."
+ },
+ {
+  "id": 140,
+  "pergunta": "Qual animação de super-herói venceu o Oscar de Melhor Animação em 2019?",
+  "opcoes": [
+   "Ilha dos Cachorros",
+   "Ralph Quebra a Internet",
+   "Os Incríveis 2",
+   "Homem-Aranha no Aranhaverso"
+  ],
+  "resposta": 3,
+  "explicacao": "Miles Morales é o protagonista da animação."
+ },
+ {
+  "id": 141,
+  "pergunta": "Quem dirigiu 'Watchmen – O Filme' (2009)?",
+  "opcoes": [
+   "Bryan Singer",
+   "Sam Raimi",
+   "Matthew Vaughn",
+   "Zack Snyder"
+  ],
+  "resposta": 3,
+  "explicacao": "Snyder também dirigiu '300' e 'Homem de Aço'."
+ },
+ {
+  "id": 142,
+  "pergunta": "Como se chama a estatueta dourada entregue pela Academia de Artes e Ciências Cinematográficas?",
+  "opcoes": [
+   "Emmy",
+   "Oscar",
+   "Grammy",
+   "Globo de Ouro"
+  ],
+  "resposta": 1,
+  "explicacao": "O Globo de Ouro é entregue por jornalistas estrangeiros em Hollywood."
+ },
+ {
+  "id": 143,
+  "pergunta": "Em qual cidade americana fica o famoso letreiro 'HOLLYWOOD'?",
+  "opcoes": [
+   "São Francisco",
+   "Nova York",
+   "Los Angeles",
+   "Las Vegas"
+  ],
+  "resposta": 2,
+  "explicacao": "O letreiro fica nas colinas de Hollywood, em Los Angeles."
+ },
+ {
+  "id": 144,
+  "pergunta": "Qual estúdio tem um leão que ruge em seu logotipo?",
+  "opcoes": [
+   "MGM",
+   "Paramount",
+   "Universal",
+   "Warner Bros."
+  ],
+  "resposta": 0,
+  "explicacao": "O leão Leo abre os filmes da Metro-Goldwyn-Mayer."
+ },
+ {
+  "id": 145,
+  "pergunta": "Qual é o prêmio máximo do Festival de Cannes?",
+  "opcoes": [
+   "Leão de Ouro",
+   "Palma de Ouro",
+   "Concha de Ouro",
+   "Urso de Ouro"
+  ],
+  "resposta": 1,
+  "explicacao": "Leão de Ouro é de Veneza, Urso de Ouro é de Berlim e Concha de Ouro é de San Sebastián."
+ },
+ {
+  "id": 146,
+  "pergunta": "Qual atriz brasileira foi indicada ao Oscar de Melhor Atriz por 'Central do Brasil' (1998)?",
+  "opcoes": [
+   "Sônia Braga",
+   "Fernanda Torres",
+   "Fernanda Montenegro",
+   "Regina Casé"
+  ],
+  "resposta": 2,
+  "explicacao": "Fernanda Torres, sua filha, foi indicada por 'Ainda Estou Aqui'."
+ },
+ {
+  "id": 147,
+  "pergunta": "Qual filme brasileiro venceu o Oscar de Melhor Filme Internacional em 2025?",
+  "opcoes": [
+   "O Auto da Compadecida",
+   "Central do Brasil",
+   "Cidade de Deus",
+   "Ainda Estou Aqui"
+  ],
+  "resposta": 3,
+  "explicacao": "O filme, dirigido por Walter Salles, foi a primeira vitória do Brasil nessa categoria."
+ },
+ {
+  "id": 148,
+  "pergunta": "Quem dirigiu 'Pulp Fiction: Tempo de Violência' (1994)?",
+  "opcoes": [
+   "Robert Rodriguez",
+   "Quentin Tarantino",
+   "Martin Scorsese",
+   "Guy Ritchie"
+  ],
+  "resposta": 1,
+  "explicacao": "O filme venceu a Palma de Ouro em Cannes."
+ },
+ {
+  "id": 149,
+  "pergunta": "Para que serve a claquete usada nos sets de filmagem?",
+  "opcoes": [
+   "Medir a luz da cena",
+   "Sincronizar imagem e som e identificar cada cena",
+   "Marcar o ritmo da trilha sonora",
+   "Avisar o fim da filmagem"
+  ],
+  "resposta": 1,
+  "explicacao": "O estalo da claquete ajuda a editar o som com a imagem."
+ },
+ {
+  "id": 150,
+  "pergunta": "Quem fez a primeira exibição pública paga de cinema, em Paris, em 1895?",
+  "opcoes": [
+   "Irmãos Coen",
+   "Irmãos Wachowski",
+   "Irmãos Lumière",
+   "Irmãos Warner"
+  ],
+  "resposta": 2,
+  "explicacao": "Eles inventaram o cinematógrafo."
+ },
+ {
+  "id": 151,
+  "pergunta": "Qual é o nome da principal premiação do cinema britânico?",
+  "opcoes": [
+   "Goya",
+   "César",
+   "BAFTA",
+   "David di Donatello"
+  ],
+  "resposta": 2,
+  "explicacao": "César é francês, Goya é espanhol e David di Donatello é italiano."
+ },
+ {
+  "id": 152,
+  "pergunta": "Quem dirigiu 'Cidade de Deus' (2002)?",
+  "opcoes": [
+   "Fernando Meirelles",
+   "José Padilha",
+   "Hector Babenco",
+   "Walter Salles"
+  ],
+  "resposta": 0,
+  "explicacao": "O filme foi co-dirigido por Kátia Lund e indicado a quatro Oscars."
+ },
+ {
+  "id": 153,
+  "pergunta": "Qual filme da trilogia 'O Senhor dos Anéis' ganhou 11 Oscars em 2004?",
+  "opcoes": [
+   "O Retorno do Rei",
+   "A Sociedade do Anel",
+   "O Hobbit",
+   "As Duas Torres"
+  ],
+  "resposta": 0,
+  "explicacao": "Venceu em todas as categorias em que foi indicado."
+ },
+ {
+  "id": 154,
+  "pergunta": "Quem foi a primeira mulher a ganhar o Oscar de Melhor Direção?",
+  "opcoes": [
+   "Kathryn Bigelow",
+   "Jane Campion",
+   "Greta Gerwig",
+   "Sofia Coppola"
+  ],
+  "resposta": 0,
+  "explicacao": "Ela venceu em 2010 por 'Guerra ao Terror'."
+ },
+ {
+  "id": 155,
+  "pergunta": "Quem dirigiu 'Parasita' (2019)?",
+  "opcoes": [
+   "Bong Joon-ho",
+   "Lee Chang-dong",
+   "Kim Ki-duk",
+   "Park Chan-wook"
+  ],
+  "resposta": 0,
+  "explicacao": "Bong também dirigiu 'O Hospedeiro' e 'Expresso do Amanhã'."
+ },
+ {
+  "id": 156,
+  "pergunta": "Em que ano foi realizada a primeira cerimônia do Oscar?",
+  "opcoes": [
+   "1929",
+   "1920",
+   "1935",
+   "1945"
+  ],
+  "resposta": 0,
+  "explicacao": "Aconteceu em um jantar em Hollywood, com a entrega de apenas 15 estatuetas."
+ },
+ {
+  "id": 157,
+  "pergunta": "Quem dirigiu 'Deus e o Diabo na Terra do Sol' (1964)?",
+  "opcoes": [
+   "Glauber Rocha",
+   "Joaquim Pedro de Andrade",
+   "Ruy Guerra",
+   "Nelson Pereira dos Santos"
+  ],
+  "resposta": 0,
+  "explicacao": "O filme é um marco do Cinema Novo brasileiro."
+ }
+]

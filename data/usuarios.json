@@ -1,0 +1,24 @@
+[
+    {
+        "id": "9e27c8bc-45b0-4903-afd2-77f2f40ab755",
+        "nome": "Júnior Bastos",
+        "email": "junior.bastos@email.com",
+        "senha": "scrypt:32768:8:1$rohsGGsLNjUeu6VD$70f8426031bed4907d329c8822d6f6285ba49b3bd970d58d80342372a90b8d5395bb581114e1a9ff88592b199000dca3e59028e5096e99f30cb496697ec15557",
+        "foto": "b9a57196-5db7-409b-a473-2d722ba866e1_user-33638_1280.png",
+        "quiz_pontos": 0,
+        "quiz_partidas": 0,
+        "naval_vitorias": 0,
+        "naval_derrotas": 0
+    },
+    {
+        "id": "12c2c865-58f5-4af4-9d64-a49e3affa249",
+        "nome": "Kesya Marques",
+        "email": "kesya.marques@email.com",
+        "senha": "scrypt:32768:8:1$mPqsUxhmaEfVmAAQ$e0b86662f4606b92d98a68d3826c8bf1f22e5f443abfaedce039558c33152315d6efeea36e33e3a0bed479cb43cc93a6e44864f99aec827082fc5fa28bd72c2c",
+        "foto": "f3149bdf-57b6-4174-8d72-6b5409824744_OIP.webp",
+        "quiz_pontos": 0,
+        "quiz_partidas": 0,
+        "naval_vitorias": 0,
+        "naval_derrotas": 0
+    }
+]

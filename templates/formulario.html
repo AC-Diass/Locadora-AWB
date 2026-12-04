@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}{{ acao }} Filme - Locadora{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body">
+                <h3 class="card-title text-center mb-4">{{ acao }} Filme</h3>
+                <form method="POST" enctype="multipart/form-data">
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Título do Filme</label>
+                        <input type="text" class="form-control" name="titulo" value="{{ item.titulo if item else '' }}" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Gênero (Categoria)</label>
+                        <select class="form-select" name="categoria" required>
+                            <option value="">Selecione o gênero...</option>
+                            <option value="Ação" {% if item.categoria == 'Ação' %}selected{% endif %}>Ação</option>
+                            <option value="Comédia" {% if item.categoria == 'Comédia' %}selected{% endif %}>Comédia</option>
+                            <option value="Drama" {% if item.categoria == 'Drama' %}selected{% endif %}>Drama</option>
+                            <option value="Ficção Científica" {% if item.categoria == 'Ficção Científica' %}selected{% endif %}>Ficção Científica</option>
+                            <option value="Terror" {% if item.categoria == 'Terror' %}selected{% endif %}>Terror</option>
+                            <option value="Romance" {% if item.categoria == 'Romance' %}selected{% endif %}>Romance</option>
+                            <option value="Animação" {% if item.categoria == 'Animação' %}selected{% endif %}>Animação</option>
+                            <option value="Aventura" {% if item.categoria == 'Aventura' %}selected{% endif %}>Aventura</option>
+                            <option value="Suspense" {% if item.categoria == 'Suspense' %}selected{% endif %}>Suspense</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Descrição / Sinopse</label>
+                        <textarea class="form-control" name="descricao" rows="3" required>{{ item.descricao if item else '' }}</textarea>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Preço do Aluguer (R$)</label>
+                            <input type="number" step="0.01" min="0" class="form-control" name="preco" value="{{ item.preco if item else '5.00' }}" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Cópias Disponíveis</label>
+                            <input type="number" min="1" class="form-control" name="copias" value="{{ item.copias if item else '1' }}" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Capa do Filme (Imagem)</label>
+                        <input type="file" class="form-control" name="imagem">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">{{ acao }} Filme</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

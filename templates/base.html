@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CinerIF{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='logo.png') }}" alt="Logotipo CineLocadora" width="32" height="32" class="me-2 rounded" style="object-fit: cover;">
+                <span>CinerIF</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto align-items-center gap-2">
+                    <a class="nav-link" href="{{ url_for('index') }}">Catálogo</a>
+                    {% if session.get('user_id') %}
+                        <a class="nav-link" href="{{ url_for('painel') }}">Meu Painel</a>
+                        <a class="nav-link" href="{{ url_for('quiz_inicio') }}">Quiz</a>
+                        <a class="nav-link" href="{{ url_for('naval_lista') }}">Batalha Naval</a>
+                        <a class="nav-link" href="{{ url_for('ranking') }}">Ranking</a>
+                        <div class="nav-item dropdown d-flex align-items-center">
+                            <img src="{{ url_for('static', filename='uploads/' + session.get('user_foto', 'default.png')) }}" class="rounded-circle me-1" width="30" height="30" style="object-fit: cover;" alt="Foto do usuário">
+                            <a class="nav-link dropdown-toggle fw-semibold text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Olá, {{ session.get('user_name') }}
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="{{ url_for('perfil') }}">Editar / Alterar Perfil</a></li>
+                                <li><a class="dropdown-item text-danger" href="{{ url_for('perfil') }}#excluir-conta">Excluir Conta</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="{{ url_for('logout') }}">Sair</a></li>
+                            </ul>
+                        </div>
+                    {% else %}
+                        <a class="nav-link" href="{{ url_for('login') }}">Entrar</a>
+                        <a class="nav-link" href="{{ url_for('registro') }}">Registar</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container flex-grow-1">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </div>
+
+    <footer class="bg-dark text-white-50 text-center py-3 mt-5">
+        <div class="container small">
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="Logotipo" width="20" height="20" class="me-1 rounded" style="object-fit: cover;">
+            CinerIF - Locadora, Quiz e Batalha Naval.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
